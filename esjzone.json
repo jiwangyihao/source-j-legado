@@ -6,6 +6,7 @@
     "bookSourceType": 0,
     "bookSourceUrl": "https://www.esjzone.one",
     "bookUrlPattern": "https?://www.esjzone.one/detail/.*",
+    "concurrentRate": "3000",
     "customButton": false,
     "customOrder": 253,
     "enabled": true,
