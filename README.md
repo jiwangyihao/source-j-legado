@@ -80,6 +80,8 @@ https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/bilinovel-like.j
 
 几个像是用哔轻源码搭建的站，无加密，访问速度快一些，但更新比较少。
 
+其中，三七轻小说（`m.37yq.com`）已失效。经 2026-12-13 核实，`37yq.com`、`www.37yq.com` 和 `m.37yq.com` 均已停放待售。
+
 ## 轻小说文库
 
 ### 导入地址（如需一键导入，请从 [Github Pages](https://source.jwyihao.top) 打开本页面，并且需要浏览器支持跳转第三方链接）
